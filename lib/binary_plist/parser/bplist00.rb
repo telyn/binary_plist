@@ -13,6 +13,8 @@ require "binary_plist/parser/object_readers/null"
 require "binary_plist/parser/object_readers/utf16_string"
 require "binary_plist/parser/object_readers/date"
 require "binary_plist/parser/object_readers/real"
+require "binary_plist/parser/object_readers/bool"
+require "binary_plist/parser/object_readers/dict"
 
 module BinaryPList
   module Parser
@@ -27,6 +29,8 @@ module BinaryPList
             ObjectReaders::UTF16String,
             ObjectReaders::Date,
             ObjectReaders::Real,
+            ObjectReaders::Bool,
+            ObjectReaders::Dict,
           ]
         end
       end
